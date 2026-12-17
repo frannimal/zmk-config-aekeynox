@@ -20,10 +20,10 @@
 #define X_VIMBK &kp CMD(B)
 #define X_LOCA  &kp CMD(H)
 #define X_FIND  &kp CMD(G)
-#define X_SEL_L &kp LC(LS(LEFT))
-#define X_MOV_L &kp LC(LEFT)
-#define X_MOV_R &kp LC(RIGHT)
-#define X_SEL_R &kp LC(LS(RIGHT))
+#define X_SEL_L &kp LA(LS(LEFT))
+#define X_MOV_L &kp LA(LEFT)
+#define X_MOV_R &kp LA(RIGHT)
+#define X_SEL_R &kp LA(LS(RIGHT))
 
 /**
  * Arsenik Symbols:

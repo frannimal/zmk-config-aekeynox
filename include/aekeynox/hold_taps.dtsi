@@ -25,9 +25,9 @@
  */
 
 #ifdef MACOS
-  #define GUI_OPT LALT
+  #define GUI_OPT LCTL
   #define CTL_CMD LGUI
-  #define ALT_CTL LCTL
+  #define ALT_CTL LALT
 #else
   #define GUI_OPT LGUI
   #define CTL_CMD LCTL
