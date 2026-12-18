@@ -324,7 +324,7 @@
     OMIT_IF_NO_REF vim_prev: vim_prev {
       compatible = "zmk,behavior-mod-morph";
       #binding-cells = <0>;
-      bindings = <&kp LA(LEFT)>, <&kp LS(GRAVE)>;
+      bindings = <&kp LG(LBKT)>, <&kp LS(GRAVE)>;
       mods      = <(MOD_LALT|MOD_LGUI)>;
       keep-mods = <(MOD_LALT|MOD_LGUI)>;
     };
@@ -332,7 +332,7 @@
     OMIT_IF_NO_REF vim_next: vim_next {
       compatible = "zmk,behavior-mod-morph";
       #binding-cells = <0>;
-      bindings = <&kp LA(RIGHT)>, <&kp GRAVE>;
+      bindings = <&kp LG(RBKT)>, <&kp GRAVE>;
       mods      = <(MOD_LALT|MOD_LGUI)>;
       keep-mods = <(MOD_LALT|MOD_LGUI)>;
     };
