@@ -46,8 +46,8 @@
 
 // second row
 #define S_LBRC  &kp LBRC
-#define S_LPAR  &kp RA(S)
-#define S_RPAR  &kp RA(D)
+#define S_LPAR  &odk_ergol_lpar
+#define S_RPAR  &odk_ergol_rpar
 #define S_RBRC  &kp RBRC
 #define S_EQUAL &kp EQUAL
 #define S_BSLH  &kp BSLH
